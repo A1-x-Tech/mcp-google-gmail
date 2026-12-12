@@ -20,7 +20,7 @@ No parameters in the normal flow: the code arrives at the local listener. Server
 
 ## What it returns
 
-The connected account email, token expiry, whether automatic renewal is available and the stored file path. If the verification call fails, the login is still saved and the reason is reported instead of a false "all good".
+The connected account email, token expiry, whether automatic renewal is available and the stored file path. If the verification call fails, the login is still saved and the reason is reported instead of a false "all good". Logging in under a different Google account replaces the previous login locally and reports `previousAccountEmail`; the previous account's access at Google is not revoked.
 
 ## What changes in Gmail
 
